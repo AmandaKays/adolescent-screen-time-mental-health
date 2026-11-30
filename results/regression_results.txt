@@ -1,0 +1,109 @@
+MODEL 1: SCREEN TIME
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              bdi_total   R-squared:                       0.018
+Model:                            OLS   Adj. R-squared:                  0.018
+Method:                 Least Squares   F-statistic:                     88.41
+Date:                Fri, 27 Nov 2026   Prob (F-statistic):           8.03e-21
+Time:                        22:55:25   Log-Likelihood:                -16601.
+No. Observations:                4810   AIC:                         3.321e+04
+Df Residuals:                    4808   BIC:                         3.322e+04
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const           4.0250      0.362     11.106      0.000       3.315       4.735
+screen_mean     1.0085      0.107      9.402      0.000       0.798       1.219
+==============================================================================
+Omnibus:                     1786.370   Durbin-Watson:                   2.007
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             6454.146
+Skew:                           1.866   Prob(JB):                         0.00
+Kurtosis:                       7.274   Cond. No.                         12.0
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+MODEL 2: SLEEP DISTURBANCES
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              bdi_total   R-squared:                       0.145
+Model:                            OLS   Adj. R-squared:                  0.145
+Method:                 Least Squares   F-statistic:                     814.4
+Date:                Fri, 27 Nov 2026   Prob (F-statistic):          1.32e-165
+Time:                        22:55:25   Log-Likelihood:                -16269.
+No. Observations:                4810   AIC:                         3.254e+04
+Df Residuals:                    4808   BIC:                         3.255e+04
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.7219      0.251      2.871      0.004       0.229       1.215
+sleep_mean     3.4443      0.121     28.537      0.000       3.208       3.681
+==============================================================================
+Omnibus:                     1726.797   Durbin-Watson:                   2.009
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             6463.631
+Skew:                           1.778   Prob(JB):                         0.00
+Kurtosis:                       7.428   Cond. No.                         6.11
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+MODEL 3: COMBINED MODEL
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              bdi_total   R-squared:                       0.155
+Model:                            OLS   Adj. R-squared:                  0.154
+Method:                 Least Squares   F-statistic:                     440.1
+Date:                Fri, 27 Nov 2026   Prob (F-statistic):          3.02e-176
+Time:                        22:55:25   Log-Likelihood:                -16240.
+No. Observations:                4810   AIC:                         3.249e+04
+Df Residuals:                    4807   BIC:                         3.251e+04
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const          -1.5373      0.391     -3.932      0.000      -2.304      -0.771
+screen_mean     0.7512      0.100      7.516      0.000       0.555       0.947
+sleep_mean      3.3606      0.121     27.885      0.000       3.124       3.597
+==============================================================================
+Omnibus:                     1718.327   Durbin-Watson:                   2.010
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             6410.826
+Skew:                           1.770   Prob(JB):                         0.00
+Kurtosis:                       7.411   Cond. No.                         15.8
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+MODEL 3: HC3 ROBUST RESULTS
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              bdi_total   R-squared:                       0.155
+Model:                            OLS   Adj. R-squared:                  0.154
+Method:                 Least Squares   F-statistic:                     275.2
+Date:                Fri, 27 Nov 2026   Prob (F-statistic):          6.73e-114
+Time:                        22:55:25   Log-Likelihood:                -16240.
+No. Observations:                4810   AIC:                         3.249e+04
+Df Residuals:                    4807   BIC:                         3.251e+04
+Df Model:                           2                                         
+Covariance Type:                  HC3                                         
+===============================================================================
+                  coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------
+const          -1.5373      0.405     -3.799      0.000      -2.331      -0.744
+screen_mean     0.7512      0.101      7.443      0.000       0.553       0.949
+sleep_mean      3.3606      0.154     21.847      0.000       3.059       3.662
+==============================================================================
+Omnibus:                     1718.327   Durbin-Watson:                   2.010
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             6410.826
+Skew:                           1.770   Prob(JB):                         0.00
+Kurtosis:                       7.411   Cond. No.                         15.8
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
